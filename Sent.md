@@ -2,11 +2,11 @@
 
 点击菜单栏中的`发文`，会展开如下图所示的下拉菜单：
 
-<img src="https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111251716534.jpg" align="left">
+![sent](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111251716534.jpg)
 
 各菜单项功能如下：
 
-- `发文...`: 打开发文设置窗口
+- `发文...`: 打开[发文设置](https://github.com/LightAPIs/ytgdq/wiki/Sent-Settings)窗口
 
 - `从剪贴板载文`
 

@@ -22,12 +22,23 @@
 
 
 - [状态区](https://github.com/LightAPIs/ytgdq/wiki/State)
-
 - [跟打区](https://github.com/LightAPIs/ytgdq/wiki/Follow)
-
 - [跟打历史区](https://github.com/LightAPIs/ytgdq/wiki/Score)
+- [功能开关区](https://github.com/LightAPIs/ytgdq/wiki/Switch)
 
 ## 功能窗口
+
+- [跟打器设置](https://github.com/LightAPIs/ytgdq/wiki/Settings)
+- [主题设置](https://github.com/LightAPIs/ytgdq/wiki/Theme)
+- [码表管理](https://github.com/LightAPIs/ytgdq/wiki/Table)
+  - [码表文件格式](https://github.com/LightAPIs/ytgdq/wiki/Format)
+- [历史记录](https://github.com/LightAPIs/ytgdq/wiki/History)
+- [发文设置](https://github.com/LightAPIs/ytgdq/wiki/Sent-Settings)
+- [测速数据](https://github.com/LightAPIs/ytgdq/wiki/Test)
+- [速度分析](https://github.com/LightAPIs/ytgdq/wiki/Speed)
+- [跟打报告](https://github.com/LightAPIs/ytgdq/wiki/Type)
+- [按键统计](https://github.com/LightAPIs/ytgdq/wiki/Keys)
+
 
 ## 其他内容
 
