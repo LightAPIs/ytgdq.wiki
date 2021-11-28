@@ -2,7 +2,7 @@
 
 点击菜单栏中的`功能`，会展开如下图所示的下拉菜单：
 
-![function](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111252036494.jpg)
+![function](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111281446567.jpg)
 
 各菜单项功能如下：
 

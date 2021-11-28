@@ -2,7 +2,7 @@
 
 点击菜单栏中的`主题...`将打开主题设置窗口。
 
-![theme](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111261102382.jpg)
+![theme](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111281459443.jpg)
 
 主题设置可以设置以下内容：
 

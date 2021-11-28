@@ -8,15 +8,15 @@
 
 ### 基础设置
 
-![settings_1](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111261033940.jpg)
+![settings_1](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111281501800.jpg)
 
-该部分包含对照区及跟打区的背景色和字体设定，以及自定义在成绩中的个性签名内容。
+该部分包含对照区及跟打区的背景色和字体等设定。
 
 ### 成绩格式
 
-![settings_2](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111261035182.jpg)
+![settings_2](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111281503357.jpg)
 
-该部分包含设定复制成绩的格式控制。
+该部分包含设定复制成绩的格式控制选项，以及自定义在成绩中的个性签名内容。
 
 可勾选相应的成绩数据并根据其字母标识进行排序。
 
@@ -24,7 +24,7 @@
 
 ### 控制、载入及验证
 
-![settings_3](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111261048651.jpg)
+![settings_3](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111281504507.jpg)
 
 该部分包含对程序的控制，以及允许自定义载文内容的前导符和段标格式的控制(一般用于比赛文)，同时还包括检验成绩真伪功能。
 
