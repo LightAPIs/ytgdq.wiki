@@ -4,7 +4,7 @@
 
 这是跟打器跟打文段内容的主要来源。
 
-共可以选取 5 种发文文章来源：`内置文章`、`自定义文章`、`来自剪贴板`、`保存的文章`和`保存的发文`，可以通过切换发文设置窗口顶部的分页来进行切换。
+共可以选取 5 种发文文章来源：`内置文章`、`本地文章`、`来自剪贴板`、`网络文章`、`保存的文章`和`保存的发文`，可以通过切换发文设置窗口顶部的分页来进行切换。
 
 发文设置窗口的下半部则是文章信息的发文配置部分。
 
@@ -14,13 +14,13 @@
 
 #### 内置文章
 
-![sent_settings_1](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111261421606.jpg)
+![sent_settings_1](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292119311.jpg)
 
 界面左侧将展示跟打器程序内置的文章列表，包含一些常用的文章，单击文章标题即可加载内容。
 
-#### 自定义文章
+#### 本地文章
 
-![sent_settings_2](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111261437058.jpg)
+![sent_settings_2](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292121553.jpg)
 
 界面左侧将默认打开当前运行程序所在目录，可以在此处找到电脑本地保存的文本文件，并通过双击文件加载内容。
 
@@ -30,9 +30,11 @@
 
 若勾选了右侧`保存文章`选项，在开启发文后跟打器将保存该文章内容，之后可以在`保存的文章`分页下找到这篇文章。
 
+> 有关本地文章的文本文件编码格式要求见：[码表文件格式](https://github.com/LightAPIs/ytgdq/wiki/Format)
+
 #### 来自剪贴板
 
-![sent_settings_3](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111261447441.jpg)
+![sent_settings_3](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292125639.jpg)
 
 切换至该分页时程序会自动读取剪贴板中的内容，并将其当成需要发文的文章内容处理。
 
@@ -46,15 +48,31 @@
 
 若勾选了右侧`保存文章`选项，在开启发文后跟打器将保存该文章内容，之后可以在`保存的文章`分页下找到这篇文章。
 
+#### 网络文章
+
+![sent_settings_4](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292126764.jpg)
+
+界面左侧将展示来自[网络](https://github.com/LightAPIs/article-storage)的文章，双击目录将进入分类目录，双击文本项可以加载内容。
+
+默认读取文本文件名称作为文章的标题，用户可以编辑右侧输入框自定义当前文章的标题。
+
+点击右侧`编辑内容`按钮可以编辑本次发文的文章内容。
+
+点击右侧`搜索标题`按钮将在当前目录下的标题中搜索输入框内容并展示。
+
+点击右侧`随机加载`按钮将随机加载一篇文章或进入一个目录
+
+若勾选了右侧`保存文章`选项，在开启发文后跟打器将保存该文章内容，之后可以在`保存的文章`分页下找到这篇文章。
+
 #### 保存的文章
 
-![sent_settings_4](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111261452686.jpg)
+![sent_settings_5](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292132285.jpg)
 
 界面左侧将展示以前发文时保存过的文章列表，双击文章项可以加载内容。
 
 点击右侧`编辑标题`按钮可以编辑当前所选文章的标题。
 
-点击右侧`编辑内容`按钮可以编辑当前所选文章的内容。
+点击右侧`编辑文章`按钮可以编辑当前所选**文章**的内容。
 
 点击右侧`搜索标题`按钮将在保存的文章标题中搜索输入框内容并展示。
 
@@ -64,7 +82,7 @@
 
 #### 保存的发文
 
-![sent_settings_5](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111261458960.jpg)
+![sent_settings_6](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292133607.jpg)
 
 界面左侧将展示以前发文跟打过程中保存的发文配置，用于继续跟打以前没有打完的文章内容，双击配置项可以加载内容。
 
