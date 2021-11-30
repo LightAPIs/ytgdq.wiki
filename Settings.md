@@ -24,7 +24,7 @@
 
 ### 控制、载入及验证
 
-![settings_3](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111281504507.jpg)
+![settings_3](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111301955125.jpg)
 
 该部分包含对程序的控制，以及允许自定义载文内容的前导符和段标格式的控制(一般用于比赛文)，同时还包括检验成绩真伪功能。
 
