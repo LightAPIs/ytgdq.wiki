@@ -14,13 +14,13 @@
 
 #### 内置文章
 
-![sent_settings_1](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292119311.jpg)
+![sent_settings_1](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202112042309442.jpg)
 
 界面左侧将展示跟打器程序内置的文章列表，包含一些常用的文章，单击文章标题即可加载内容。
 
 #### 本地文章
 
-![sent_settings_2](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292121553.jpg)
+![sent_settings_2](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202112042309471.jpg)
 
 界面左侧将默认打开当前运行程序所在目录，可以在此处找到电脑本地保存的文本文件，并通过双击文件加载内容。
 
@@ -28,13 +28,15 @@
 
 点击右侧`编辑内容`按钮可以编辑本次发文的文章内容(**注：不是编辑文本文件的内容，结果也不会保存到文本文件中**)。
 
+如果在加载本地文本文件后读取到乱码的内容，可以尝试切换右侧`文件编码`选项至所读取文本文件的编码格式，然后再重新读取文件即可。
+
 若勾选了右侧`保存文章`选项，在开启发文后跟打器将保存该文章内容，之后可以在`保存的文章`分页下找到这篇文章。
 
 > 有关本地文章的文本文件编码格式要求见：[码表文件格式](https://github.com/LightAPIs/ytgdq/wiki/Format)
 
 #### 来自剪贴板
 
-![sent_settings_3](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292125639.jpg)
+![sent_settings_3](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202112042310311.jpg)
 
 切换至该分页时程序会自动读取剪贴板中的内容，并将其当成需要发文的文章内容处理。
 
@@ -50,7 +52,7 @@
 
 #### 网络文章
 
-![sent_settings_4](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292126764.jpg)
+![sent_settings_4](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202112042310274.jpg)
 
 界面左侧将展示来自[网络](https://github.com/LightAPIs/article-storage)的文章，双击目录将进入分类目录，双击文本项可以加载内容。
 
@@ -66,7 +68,7 @@
 
 #### 保存的文章
 
-![sent_settings_5](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292132285.jpg)
+![sent_settings_5](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202112042311705.jpg)
 
 界面左侧将展示以前发文时保存过的文章列表，双击文章项可以加载内容。
 
@@ -82,7 +84,7 @@
 
 #### 保存的发文
 
-![sent_settings_6](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111292133607.jpg)
+![sent_settings_6](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202112042311293.jpg)
 
 界面左侧将展示以前发文跟打过程中保存的发文配置，用于继续跟打以前没有打完的文章内容，双击配置项可以加载内容。
 

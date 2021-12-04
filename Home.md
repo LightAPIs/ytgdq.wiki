@@ -18,7 +18,7 @@
 
 以下是第一次启动雨天跟打器的程序界面：
 
-![home](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202111251552720.jpg)
+![home](https://cdn.jsdelivr.net/gh/LightAPIs/PicGoImg@master/img/202112042256129.jpg)
 
 ### 各部分区域
 
