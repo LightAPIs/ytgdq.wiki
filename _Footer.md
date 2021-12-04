@@ -1,1 +1,1 @@
-雨天跟打器使用说明
+[雨天跟打器使用说明](https://github.com/LightAPIs/ytgdq/wiki)
