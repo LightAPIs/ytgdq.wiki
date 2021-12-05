@@ -27,6 +27,7 @@
 - [速度分析](https://github.com/LightAPIs/ytgdq/wiki/Speed)
 - [跟打报告](https://github.com/LightAPIs/ytgdq/wiki/Type)
 - [按键统计](https://github.com/LightAPIs/ytgdq/wiki/Keys)
+- [速度评级](https://github.com/LightAPIs/ytgdq/wiki/Grade)
 
 ## 其他内容
 
