@@ -17,6 +17,7 @@
 
 ## 功能窗口
 
+- [发文状态](https://github.com/LightAPIs/ytgdq/wiki/Static)
 - [跟打器设置](https://github.com/LightAPIs/ytgdq/wiki/Settings)
 - [主题设置](https://github.com/LightAPIs/ytgdq/wiki/Theme)
 - [码表管理](https://github.com/LightAPIs/ytgdq/wiki/Table)
